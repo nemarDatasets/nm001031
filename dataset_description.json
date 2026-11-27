@@ -1,0 +1,24 @@
+{
+  "Name": "The Neural Correlates and Behavioural Development of Response Inhibition across the Transition from Infancy to Toddlerhood: An fNIRS study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "EthicsApprovals": [
+    "The OEEF study is a larger longitudinal study that aims to examine the development of early executive functions in the first years of life (University of Oxford Central University Research Ethics Committee: R57972/RE010). Written informed consent was obtained from the caregivers of all participants before being included in the study. (pmc_efetch:PMC12272267 (doi:10.1162/imag_a_00206))"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/j3s7g",
+    "https://doi.org/10.1162/imag_a_00206",
+    "https://doi.org/10.31234/osf.io/w7mkq"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/j3s7g"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

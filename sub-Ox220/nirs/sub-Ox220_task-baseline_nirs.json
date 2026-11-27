@@ -1,0 +1,10 @@
+{
+  "TaskName": "baseline",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 92,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 37.1,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 46
+}
