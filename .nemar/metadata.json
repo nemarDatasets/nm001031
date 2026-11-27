@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1162/imag_a_00206",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.31234/osf.io/w7mkq",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001031",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001031",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The Neural Correlates and Behavioural Development of Response Inhibition across the Transition from Infancy to Toddlerhood: An fNIRS study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "108 MB (130 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants and toddlers, collected to examine the neural correlates and behavioural development of response inhibition across the transition from infancy to toddlerhood. It is drawn from the Oxford Early Executive Function (OEEF) longitudinal study of early executive function development. The data are BIDS-formatted and released under CC-BY-4.0.",
+  "keywords": [
+    {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "executive function"
+    },
+    {
+      "term": "infancy"
+    },
+    {
+      "term": "toddlerhood"
+    },
+    {
+      "term": "child development"
+    },
+    {
+      "term": "longitudinal study"
+    }
+  ],
+  "source_hash": "6f64b6068e2d85bf0ee2d21802c4f211b7a7a60eb5a2c4553c22eef945699774"
+}
