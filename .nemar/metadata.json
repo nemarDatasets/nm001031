@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Neural Correlates and Behavioural Development of Response Inhibition across the Transition from Infancy to Toddlerhood: An fNIRS study",
-  "description": "A derivative fNIRS dataset of block-averaged haemodynamic responses (HbO, HbR, HbT) from 43 toddlers performing a response inhibition task, with baseline, control and experimental conditions. It derives from the Oxford Early Executive Function (OEEF) longitudinal study of the transition from infancy to toddlerhood. Data are the authors' Homer2 group results converted to SNIRF with BIDS sidecars, with no further processing.",
+  "description": "A derivative fNIRS dataset from 43 toddlers in the longitudinal OEEF study of early executive function development, examining the neural correlates of response inhibition across the transition from infancy to toddlerhood. It contains block-averaged haemodynamic responses (HbO, HbR, HbT) per participant for baseline, control and experimental conditions. The data were converted to SNIRF with BIDS sidecars from the authors' Homer2 group results.",
+  "methods_description": "Per-participant, per-condition block averages (Homer2 dcAvg) of 37.1 s at 10 Hz were taken from the authors' groupResults.mat and written to SNIRF without additional filtering, averaging, baseline correction or rescaling. Channels excluded upstream are kept as NaN.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,7 +39,12 @@
       "term": "executive function"
     },
     {
-      "term": "neurodevelopment"
+      "term": "haemodynamic response"
+    },
+    {
+      "term": "Child Development",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002657"
     }
   ],
   "related_identifiers": [
@@ -77,6 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Block-averaged haemodynamic responses (Homer2 dcAvg, 37.1 s at 10 Hz) were taken from the authors' groupResults.mat and converted to SNIRF format. Channels excluded upstream remain NaN. No filtering, averaging, baseline correction or rescaling was applied during conversion.",
-  "source_hash": "90ec200485275cc27cdae317a0aaa972c64e2ca22c30fa2bd23d1784f54c66a3"
+  "source_hash": "93d01611fb2faf8a081cac1f4eac1e3a55711ccafa035ce0a2fc59c0676104da"
 }
