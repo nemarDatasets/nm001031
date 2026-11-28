@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "The Neural Correlates and Behavioural Development of Response Inhibition across the Transition from Infancy to Toddlerhood: An fNIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings used to examine the neural correlates and behavioural development of response inhibition across the transition from infancy to toddlerhood. It is drawn from the Oxford Early Executive Function (OEEF) longitudinal study, which follows the development of early executive functions in the first years of life. The data are organized in BIDS format.",
+  "description": "A derivative fNIRS dataset of block-averaged haemodynamic responses (HbO, HbR, HbT) from 43 toddlers performing a response inhibition task, with baseline, control and experimental conditions. It derives from the Oxford Early Executive Function (OEEF) longitudinal study of the transition from infancy to toddlerhood. Data are the authors' Homer2 group results converted to SNIRF with BIDS sidecars, with no further processing.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Abigail Fiske": {},
@@ -50,7 +50,7 @@
     {
       "identifier": "10.31234/osf.io/w7mkq",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001031",
@@ -77,5 +77,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c2b77719aa006827e1981324d257bc28d70ddcf344a4183d851b77499db6e013"
+  "methods_description": "Block-averaged haemodynamic responses (Homer2 dcAvg, 37.1 s at 10 Hz) were taken from the authors' groupResults.mat and converted to SNIRF format. Channels excluded upstream remain NaN. No filtering, averaging, baseline correction or rescaling was applied during conversion.",
+  "source_hash": "90ec200485275cc27cdae317a0aaa972c64e2ca22c30fa2bd23d1784f54c66a3"
 }
