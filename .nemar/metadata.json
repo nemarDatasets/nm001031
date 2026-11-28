@@ -1,9 +1,46 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "The Neural Correlates and Behavioural Development of Response Inhibition across the Transition from Infancy to Toddlerhood: An fNIRS study",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings used to examine the neural correlates and behavioural development of response inhibition across the transition from infancy to toddlerhood. It is drawn from the Oxford Early Executive Function (OEEF) longitudinal study, which follows the development of early executive functions in the first years of life. The data are organized in BIDS format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Abigail Fiske": {},
+    "Carina de Klerk": {
+      "orcid": "0000-0002-6005-7880"
+    },
+    "Liam H Collins-Jones": {
+      "orcid": "0000-0003-0372-8366"
+    },
+    "Gaia Scerif": {
+      "orcid": "0000-0002-6371-8875"
+    },
+    "Karla Holmboe": {
+      "orcid": "0000-0003-3157-6101"
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "infancy"
+    },
+    {
+      "term": "toddlerhood"
+    },
+    {
+      "term": "executive function"
+    },
+    {
+      "term": "neurodevelopment"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1162/imag_a_00206",
@@ -13,7 +50,7 @@
     {
       "identifier": "10.31234/osf.io/w7mkq",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001031",
@@ -26,14 +63,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The Neural Correlates and Behavioural Development of Response Inhibition across the Transition from Infancy to Toddlerhood: An fNIRS study",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "108 MB (130 files)"
   ],
@@ -43,32 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants and toddlers, collected to examine the neural correlates and behavioural development of response inhibition across the transition from infancy to toddlerhood. It is drawn from the Oxford Early Executive Function (OEEF) longitudinal study of early executive function development. The data are BIDS-formatted and released under CC-BY-4.0.",
-  "keywords": [
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "response inhibition"
-    },
-    {
-      "term": "executive function"
-    },
-    {
-      "term": "infancy"
-    },
-    {
-      "term": "toddlerhood"
-    },
-    {
-      "term": "child development"
-    },
-    {
-      "term": "longitudinal study"
-    }
-  ],
-  "source_hash": "6f64b6068e2d85bf0ee2d21802c4f211b7a7a60eb5a2c4553c22eef945699774"
+  "source_hash": "c2b77719aa006827e1981324d257bc28d70ddcf344a4183d851b77499db6e013"
 }
