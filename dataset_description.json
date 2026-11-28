@@ -1,9 +1,9 @@
 {
   "Name": "The Neural Correlates and Behavioural Development of Response Inhibition across the Transition from Infancy to Toddlerhood: An fNIRS study",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "Authors": [
     "Abigail Fiske",
     "Carina de Klerk",
@@ -24,5 +24,15 @@
       "URL": "https://osf.io/j3s7g"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Original authors' processing",
+      "Description": "Per-participant, per-condition block averages (Homer2 dcAvg) taken from the authors' groupResults.mat (OSF project j3s7g)."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling."
+    }
+  ]
 }
