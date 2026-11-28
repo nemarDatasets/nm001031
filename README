@@ -25,3 +25,7 @@ Format conversion only: the authors' processed export was written to SNIRF (proc
 
 ## Ethics
 The OEEF study is a larger longitudinal study that aims to examine the development of early executive functions in the first years of life (University of Oxford Central University Research Ethics Committee: R57972/RE010). Written informed consent was obtained from the caregivers of all participants before being included in the study. (pmc_efetch:PMC12272267 (doi:10.1162/imag_a_00206))
+## SNIRF container notes
+- `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
+- HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. HbT is in a second data block of the same file (`/nirs/data2`) with the same time vector, because MNE-Python has no channel type for it and reads `/nirs/data1` only. No value was changed.
+- All 129 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
