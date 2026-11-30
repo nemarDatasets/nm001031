@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Neural Correlates and Behavioural Development of Response Inhibition across the Transition from Infancy to Toddlerhood: An fNIRS study",
-  "description": "A derivative fNIRS dataset from 43 toddlers in the longitudinal OEEF study of early executive function development, examining the neural correlates of response inhibition across the transition from infancy to toddlerhood. It contains block-averaged haemodynamic responses (HbO, HbR, HbT) per participant for baseline, control and experimental conditions. The data were converted to SNIRF with BIDS sidecars from the authors' Homer2 group results.",
-  "methods_description": "Per-participant, per-condition block averages (Homer2 dcAvg) of 37.1 s at 10 Hz were taken from the authors' groupResults.mat and written to SNIRF without additional filtering, averaging, baseline correction or rescaling. Channels excluded upstream are kept as NaN.",
+  "description": "A derivative fNIRS dataset from 43 toddlers in a longitudinal study of early executive function development (the OEEF study), examining the neural correlates of response inhibition across the transition from infancy to toddlerhood. It contains block-averaged haemodynamic responses (HbO, HbR, HbT) for baseline, control and experimental conditions, converted to SNIRF with BIDS sidecars from the authors' Homer2 group results.",
+  "methods_description": "Per-participant, per-condition block averages (Homer2 dcAvg) were taken from the authors' groupResults.mat and written to SNIRF format. Each averaged response is 37.1 s long, sampled at 10 Hz, with HbO, HbR and HbT concentration changes per source-detector channel. Channels excluded upstream are kept as NaN. No filtering, averaging, baseline correction or rescaling was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,12 +39,12 @@
       "term": "executive function"
     },
     {
-      "term": "haemodynamic response"
+      "term": "hemodynamic response"
     },
     {
-      "term": "Child Development",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D002657"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -75,13 +75,14 @@
     "nirs"
   ],
   "sizes": [
-    "108 MB (130 files)"
+    "196 MB (259 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "93d01611fb2faf8a081cac1f4eac1e3a55711ccafa035ce0a2fc59c0676104da"
+  "source_hash": "fd0c1209e8f98d2ed34ba55cf2c467d9ee9ab45b8e094786722fde6a70945a7f"
 }
